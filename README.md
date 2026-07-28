@@ -61,9 +61,6 @@ API RESTful com operações CRUD, estrutura em camadas e foco em boas práticas 
 ### ⚙️ Simulador de Escalonamento FCFS
 Simulação do algoritmo First Come First Served em C puro, com cálculo de tempo de espera e turnaround.
 
-### 🏥 Página Web Hospitalar
-Interface web institucional responsiva desenvolvida com HTML, CSS e JavaScript puro.
-
 ---
 
 ## 🎯 Objetivo
